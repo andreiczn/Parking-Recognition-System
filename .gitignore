@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data Folders (Too Large for GitHub)
+train/
+test/
+valid/
+coco_extracted_data/
+coco_augmented/
+augmented_data/
+prepared_data/
+output/
+pklot_extracted_data/
+pklot_augmented/
+auto_extracted_data/
+auto_augmented/
+
+# Model Files (Too Large for GitHub)
+*.pth
+*.pkl
+*.h5
+*.weights
+
+# Result Images
+*.jpg
+*.jpeg
+*.png
+*.bmp
+!screenshot*.png
+!demo*.png
+
+# Temporary Files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Dataset Files
+*.json
+!requirements.txt
+!package.json
+
+# Jupyter Notebooks (if any)
+.ipynb_checkpoints/
+*.ipynb
+
+# Misc
+testing.jpg
+ml_detection_result.jpg
+parking_spots.pkl
